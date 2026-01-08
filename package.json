@@ -1,0 +1,12 @@
+{
+  "name": "trading-platform-workspace",
+  "version": "1.0.0",
+  "description": "Complete trading platform with backend and frontends",
+  "scripts": {
+    "install:all": "npm install && cd frontend-user/ktrade-studio-pro && npm install && cd ../../frontend-admin/sentinel-console && npm install && cd ../..",
+    "dev:backend": "cd backend-api && npm run dev",
+    "dev:user": "cd frontend-user/ktrade-studio-pro && npm run dev",
+    "dev:admin": "cd frontend-admin/sentinel-console && npm run dev",
+    "build:all": "cd backend-api && npm run build && cd ../frontend-user/ktrade-studio-pro && npm run build && cd ../../frontend-admin/sentinel-console && npm run build"
+  }
+}
